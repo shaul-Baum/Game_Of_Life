@@ -1,0 +1,18 @@
+simulation:
+  steps: 50
+  grid_size: [10, 10]
+
+entities:
+  plant:
+    lifespan: 6
+  herbivore:
+    lifespan: 15
+    sight_radius: 4
+    reproduction_cooldown: 4
+  predator:
+    lifespan: 20
+    sight_radius: 5
+    reproduction_cooldown: 5
+
+
+
