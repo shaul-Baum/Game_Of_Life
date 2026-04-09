@@ -5,19 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="39b6184f-37ca-4d10-89b2-c7b35e188f4f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Game_Of_Life.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/alert_manager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config.YAML" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/entities/animals/herbivore.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/entities/animals/predator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/entities/base_entity.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/entities/mobile_entity.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/entities/plant_entities.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/nature_simulation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
