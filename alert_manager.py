@@ -31,15 +31,11 @@ class AlertManager:
                     self.messages["urgent"].append(f"{i} is {percentage} percent of the screen!!")
 
     def print_and_clear(self):
+        if "2" in self.messages["h"]:
+            print(f"A predator ate {self.messages["h"]["2"]} times a herbivore.")
         if len(self.messages["urgent"]) > 0:
             for msg in self.messages["urgent"]:
                 print(msg)
-        # for msg in self.messages:
-        #     if msg in ["p","r","h"]:
-        #         for i in self.messages[msg]:
-        #             print(i,self.messages[msg][i])
-        #     else:
-        #         print(self.messages[msg])
 
     def alert_manager(self,step_count,grid):
         self.screen_changes(grid)
