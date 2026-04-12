@@ -1,5 +1,5 @@
 simulation:
-  steps: 50
+  steps: 20
   grid_size: [10, 10]
 
 entities:
