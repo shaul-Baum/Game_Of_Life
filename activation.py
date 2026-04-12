@@ -1,4 +1,5 @@
 from nature_simulation import SimulationManager
+from simulation_visualizer import SimulationVisualizer
 
 
 
@@ -15,5 +16,7 @@ screen = [
     [None, 'h', None, 'r', 'p', None, 'r', None, 'h', None],
     ['s', 'r', 'p', None, 'h', 'p', None, 'h', None, 's']
 ]
-a = SimulationManager(file_path, screen)
-a.run_simulation()
+simulation = SimulationManager(file_path, screen)
+population_by_step, events_by_step = simulation.run_simulation()
+visualizer = SimulationVisualizer(population_by_step,events_by_step)
+visualizer.render()

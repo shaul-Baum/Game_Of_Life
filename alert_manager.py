@@ -10,14 +10,14 @@ class AlertManager:
             self.total_cells = self.rows * self.cols
         else:
             return
-        self.step_summary = {"0": self.count_entities(grid)}
+        self.population_by_step = {0: self.count_entities(grid)}
         self.messages = {"p": Counter(), "r": Counter(), "h": Counter(), "urgent": []}
         self.event_descriptions ={
             1: "Dead because of time",
             2: "Devoured",
             3: "newborn"
         }
-        self.summary ={}
+        self.events_by_step ={}
 
     def step(self,typ,messages):
         for message in messages:
@@ -31,7 +31,7 @@ class AlertManager:
 
     def analyze_population_changes(self,grid,step_count):
         count = self.count_entities(grid)
-        self.step_summary[step_count] = count
+        self.population_by_step[step_count] = count
         for i in ["p","h","r"]:
             if i not in count:
                 self.messages["urgent"].append(f"{i} extinct")
@@ -51,7 +51,10 @@ class AlertManager:
 
     def run_step_analysis(self,step_count,grid):
         self.analyze_population_changes(grid,step_count)
-        self.summary[step_count] = self.messages.copy()
+        self.events_by_step[step_count] = self.messages.copy()
         self.print_and_clear()
         self.messages = {"p": Counter(), "r": Counter(), "h": Counter(), "urgent": []}
         return
+
+    def get_data(self):
+        return self.population_by_step,self.events_by_step

@@ -86,6 +86,7 @@ class SimulationManager:
             self.alert_manager.run_step_analysis(step_num+1,self.grid)
             self.entities_list = [e for e in self.entities_list if e.is_alive]
             input()
+        return self.alert_manager.get_data()
 
     def execute_step(self):
 
